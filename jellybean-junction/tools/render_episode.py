@@ -42,27 +42,12 @@ def load_narration():
                           "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
     return np.frombuffer(raw, dtype=np.float32).copy()
 
-narr = load_narration()
-pieces, scenes, t = [np.zeros(int(LEAD * SR), np.float32)], [], LEAD
-offsets = []
-for s, e, pad, name in SEGS:
-    seg = narr[int(s * SR):int(e * SR)]
-    fade = min(len(seg), int(0.01 * SR))
-    seg[-fade:] *= np.linspace(1, 0, fade)
-    pieces.append(seg); pieces.append(np.zeros(int(pad * SR), np.float32))
-    offsets.append((s, e, t - s))
-    scenes.append((name, t, t + (e - s) + pad))
-    t += (e - s) + pad
-voice = np.concatenate(pieces)
-DUR = len(voice) / SR
+from jj_engine import Timeline, loudnorm_filter, balance_mix, write_wav, ensure_true_peak  # noqa: E402  (silence-snapped cuts with fades both ways)
+_tl = Timeline(load_narration(), SEGS, lead=LEAD, words=timing["words"])
+voice, DUR, scenes, remap = _tl.voice, _tl.dur, _tl.scenes, _tl.remap
+CUT_REPORT = _tl.cut_report
 
-def remap(x):
-    for s, e, off in offsets:
-        if s - 1e-6 <= x <= e + 1e-6:
-            return x + off
-    return x
-
-words = [dict(w, t0=remap(w["start"]), t1=remap(w["end"])) for w in timing["words"] if not w["text"].startswith("[")]
+words = _tl.words  # onset-corrected
 
 def word_time(text, nth=0, after=0.0):
     hits = [w for w in words if w["text"].lower().strip(".!?,") == text and w["t0"] >= after]
@@ -116,10 +101,7 @@ while b * beat < DUR:
     b += 1
 music = music[:len(voice)]
 
-# duck music under the voice
-venv = np.convolve(np.abs(voice), np.ones(4410) / 4410, mode="same")
-duck = 1 - 0.55 * np.clip(venv / (venv.max() * 0.15), 0, 1)
-music *= np.convolve(duck, np.ones(8820) / 8820, mode="same") * 0.55
+# levels (bed, ducking, sfx vs voice) are set in jj_engine.balance_mix
 fx = np.zeros_like(voice)
 
 def add(sig, at, vol=1.0):
@@ -163,12 +145,8 @@ hy = [s for s in scenes if s[0] == "hooray"][0]
 for i in range(8):
     add(chime(84 + [0, 4, 7, 12, 7, 12, 16, 19][i]), hy[1] + i * 0.07, 0.6)
 
-mix = voice * 1.0 + music + fx
-mix = mix / max(1.0, np.abs(mix).max() / 0.95)
 wav = os.path.join(EP, f"_mix_{LAYOUT}.wav")
-with wave.open(wav, "wb") as wf:
-    wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SR)
-    wf.writeframes((mix * 32767).astype(np.int16).tobytes())
+write_wav(wav, balance_mix(voice, music, fx))
 
 # ------------------------------------------------------------------ drawing
 PORT = LAYOUT == "portrait"
@@ -316,10 +294,11 @@ if __name__ == "__main__":
         sys.exit()
     ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "medium", "-crf", "20",
-                           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out],
+                           "-pix_fmt", "yuv420p", "-af", loudnorm_filter(wav), "-ar", "48000", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out],
                           stdin=subprocess.PIPE)
     for i in range(nframes):
         ff.stdin.write(frame(i / FPS).tobytes())
     ff.stdin.close(); ff.wait()
+    ensure_true_peak(out, wav)
     json.dump({"duration": DUR, "scenes": scenes}, open(os.path.join(EP, f"_scenes_{LAYOUT}.json"), "w"), indent=1)
     print("wrote", out, round(DUR, 2), "s")

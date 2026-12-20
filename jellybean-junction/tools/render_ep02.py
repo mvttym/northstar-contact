@@ -164,6 +164,6 @@ if __name__ == "__main__":
         sys.exit()
     wav = os.path.join(EP, "_mix.wav"); mx.write(wav)
     encode(frame, int(tl.dur * FPS), W, H, wav, os.path.join(EP, "episode-02-count-to-10.mp4"))
-    os.remove(wav)
+    if not os.environ.get("JJ_KEEP_WAV"): os.remove(wav)
     json.dump({"duration": tl.dur, "scenes": tl.scenes}, open(os.path.join(EP, "scenes.json"), "w"), indent=1)
     print("ok", round(tl.dur, 2))

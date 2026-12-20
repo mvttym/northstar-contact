@@ -13,6 +13,7 @@ OUT = os.path.join(HERE, "..", "shorts")
 W, H = 1080, 1920
 GROUND = H * 0.74
 NARR = None
+WORDS = json.load(open(os.path.join(OUT, "timing.json")))["words"]
 
 SHORTS = {
     1: dict(slug="what-color", title="What color?", hook="#ff4f7b",
@@ -52,8 +53,8 @@ COLOR_WORD = {"red": "#ff3b4e", "yellow": "#e0a800", "blue": "#2f8cff"}
 
 def build(n):
     cfg = SHORTS[n]
-    tl = Timeline(NARR, cfg["segs"], lead=0.35)
-    C = {k: tl.remap(v) for k, v in cfg["cues"].items()}
+    tl = Timeline(NARR, cfg["segs"], lead=0.35, words=WORDS)
+    C = {k: tl.cue(v) for k, v in cfg["cues"].items()}  # onset-corrected
     mx = Mixer(tl, mood=cfg.get("mood", "happy"), music_vol=0.45 if cfg.get("night") else 0.55)
     st = Stage(W, H, night=cfg.get("night", False), seed=n)
     sfx(n, tl, C, mx)
@@ -315,7 +316,7 @@ def render(n, stills=False):
         return base
     wav = base + "_mix.wav"; mx.write(wav)
     encode(lambda t: draw(n, cfg, tl, C, st, t), int(tl.dur * FPS), W, H, wav, base + ".mp4")
-    os.remove(wav)
+    if not os.environ.get("JJ_KEEP_WAV"): os.remove(wav)
     return f"{n}: {tl.dur:.1f}s"
 
 
