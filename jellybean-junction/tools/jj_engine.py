@@ -73,7 +73,11 @@ class Aligner:
         # mouth noise between phrases sit around thr+5 dB and would otherwise hide the gap
         # (Ep2 "...jellybeans. Now" was placed 0.68 s early because of a breath).
         loose = find_runs(e < self.thr + 10, 10)
-        self.onsets = np.array([b / 100 for a, b in loose if b < len(e)])
+        onsets = [b / 100 for a, b in loose if b < len(e)]
+        loud = np.nonzero(e >= self.thr + 10)[0]
+        if len(loud) and (not onsets or loud[0] / 100 < onsets[0] - 0.05):
+            onsets.insert(0, loud[0] / 100)                 # first word: the file start is the "pause"
+        self.onsets = np.array(onsets)
         ws = [w for w in sorted(words, key=lambda w: w["start"]) if not w["text"].startswith("[")]
         starts = np.array([w["start"] for w in ws])
         # global lag: median distance from each real onset to the nearest word timestamp
