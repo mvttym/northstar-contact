@@ -1,0 +1,4 @@
+__pycache__/
+*_mix*.wav
+_scenes_*.json
+*.tmp.mp4

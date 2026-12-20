@@ -1,0 +1,930 @@
+{
+"source": "ElevenLabs Scribe transcript of narration_raw.mp3",
+"words": [
+{
+"text": "What",
+"start": 0.0,
+"end": 0.21
+},
+{
+"text": "color",
+"start": 0.24,
+"end": 0.512
+},
+{
+"text": "is",
+"start": 0.56,
+"end": 0.72
+},
+{
+"text": "this",
+"start": 0.8,
+"end": 1.08
+},
+{
+"text": "jellybean?",
+"start": 1.12,
+"end": 1.84
+},
+{
+"text": "Red!",
+"start": 1.92,
+"end": 2.88
+},
+{
+"text": "What",
+"start": 3.12,
+"end": 3.52
+},
+{
+"text": "color",
+"start": 3.6,
+"end": 3.84
+},
+{
+"text": "is",
+"start": 3.92,
+"end": 4.0
+},
+{
+"text": "this",
+"start": 4.08,
+"end": 4.24
+},
+{
+"text": "one?",
+"start": 4.32,
+"end": 4.64
+},
+{
+"text": "Yellow!",
+"start": 5.04,
+"end": 5.68
+},
+{
+"text": "And",
+"start": 6.0,
+"end": 6.16
+},
+{
+"text": "this",
+"start": 6.24,
+"end": 6.4
+},
+{
+"text": "one?",
+"start": 6.48,
+"end": 6.72
+},
+{
+"text": "Blue!",
+"start": 7.04,
+"end": 7.6
+},
+{
+"text": "You",
+"start": 8.0,
+"end": 8.16
+},
+{
+"text": "know",
+"start": 8.24,
+"end": 8.4
+},
+{
+"text": "your",
+"start": 8.48,
+"end": 8.56
+},
+{
+"text": "colors!",
+"start": 8.72,
+"end": 9.36
+},
+{
+"text": "How",
+"start": 9.76,
+"end": 9.92
+},
+{
+"text": "many",
+"start": 10.0,
+"end": 10.16
+},
+{
+"text": "jellybeans",
+"start": 10.24,
+"end": 10.8
+},
+{
+"text": "do",
+"start": 10.88,
+"end": 10.96
+},
+{
+"text": "you",
+"start": 11.04,
+"end": 11.12
+},
+{
+"text": "see?",
+"start": 11.2,
+"end": 11.64
+},
+{
+"text": "Let's",
+"start": 11.84,
+"end": 12.08
+},
+{
+"text": "count!",
+"start": 12.28,
+"end": 12.56
+},
+{
+"text": "One...",
+"start": 13.04,
+"end": 13.92
+},
+{
+"text": "two...",
+"start": 14.08,
+"end": 14.64
+},
+{
+"text": "three!",
+"start": 14.84,
+"end": 15.12
+},
+{
+"text": "Three",
+"start": 15.52,
+"end": 15.76
+},
+{
+"text": "jellybeans!",
+"start": 15.92,
+"end": 16.8
+},
+{
+"text": "Great",
+"start": 17.04,
+"end": 17.36
+},
+{
+"text": "counting!",
+"start": 17.44,
+"end": 18.08
+},
+{
+"text": "Five",
+"start": 18.48,
+"end": 18.8
+},
+{
+"text": "little",
+"start": 18.88,
+"end": 19.04
+},
+{
+"text": "jellybeans,",
+"start": 19.12,
+"end": 20.0
+},
+{
+"text": "ready",
+"start": 20.08,
+"end": 20.24
+},
+{
+"text": "to",
+"start": 20.32,
+"end": 20.48
+},
+{
+"text": "blast",
+"start": 20.72,
+"end": 20.96
+},
+{
+"text": "off!",
+"start": 21.04,
+"end": 21.44
+},
+{
+"text": "Count",
+"start": 21.68,
+"end": 21.84
+},
+{
+"text": "down",
+"start": 21.92,
+"end": 22.16
+},
+{
+"text": "with",
+"start": 22.24,
+"end": 22.32
+},
+{
+"text": "me!",
+"start": 22.4,
+"end": 22.64
+},
+{
+"text": "Five...",
+"start": 23.04,
+"end": 23.92
+},
+{
+"text": "four...",
+"start": 24.12,
+"end": 24.8
+},
+{
+"text": "three...",
+"start": 24.96,
+"end": 25.68
+},
+{
+"text": "two...",
+"start": 25.84,
+"end": 26.48
+},
+{
+"text": "one...",
+"start": 26.64,
+"end": 27.12
+},
+{
+"text": "Blast",
+"start": 27.189,
+"end": 27.52
+},
+{
+"text": "off!",
+"start": 27.68,
+"end": 28.16
+},
+{
+"text": "This",
+"start": 28.56,
+"end": 28.8
+},
+{
+"text": "jellybean",
+"start": 28.88,
+"end": 29.36
+},
+{
+"text": "is",
+"start": 29.44,
+"end": 29.68
+},
+{
+"text": "big!",
+"start": 29.92,
+"end": 30.48
+},
+{
+"text": "This",
+"start": 30.88,
+"end": 31.04
+},
+{
+"text": "jellybean",
+"start": 31.12,
+"end": 31.6
+},
+{
+"text": "is",
+"start": 31.68,
+"end": 31.84
+},
+{
+"text": "small!",
+"start": 32.08,
+"end": 32.4
+},
+{
+"text": "Which",
+"start": 32.72,
+"end": 32.88
+},
+{
+"text": "one",
+"start": 32.96,
+"end": 33.04
+},
+{
+"text": "is",
+"start": 33.12,
+"end": 33.2
+},
+{
+"text": "big?",
+"start": 33.28,
+"end": 33.68
+},
+{
+"text": "This",
+"start": 34.08,
+"end": 34.32
+},
+{
+"text": "one!",
+"start": 34.4,
+"end": 34.88
+},
+{
+"text": "Great",
+"start": 35.04,
+"end": 35.36
+},
+{
+"text": "job!",
+"start": 35.44,
+"end": 36.0
+},
+{
+"text": "Where",
+"start": 36.4,
+"end": 36.56
+},
+{
+"text": "is",
+"start": 36.64,
+"end": 36.8
+},
+{
+"text": "Jelly?",
+"start": 36.88,
+"end": 37.36
+},
+{
+"text": "Is",
+"start": 37.76,
+"end": 37.92
+},
+{
+"text": "Jelly",
+"start": 38.0,
+"end": 38.24
+},
+{
+"text": "behind",
+"start": 38.32,
+"end": 38.56
+},
+{
+"text": "the",
+"start": 38.64,
+"end": 38.72
+},
+{
+"text": "cloud?",
+"start": 38.8,
+"end": 39.32
+},
+{
+"text": "Peekaboo!",
+"start": 39.52,
+"end": 40.16
+},
+{
+"text": "There",
+"start": 40.48,
+"end": 40.72
+},
+{
+"text": "you",
+"start": 40.8,
+"end": 40.96
+},
+{
+"text": "are!",
+"start": 41.12,
+"end": 41.48
+},
+{
+"text": "Where",
+"start": 41.68,
+"end": 41.84
+},
+{
+"text": "did",
+"start": 41.92,
+"end": 42.0
+},
+{
+"text": "Jelly",
+"start": 42.08,
+"end": 42.32
+},
+{
+"text": "go",
+"start": 42.4,
+"end": 42.48
+},
+{
+"text": "now?",
+"start": 42.64,
+"end": 43.04
+},
+{
+"text": "Behind",
+"start": 43.36,
+"end": 43.68
+},
+{
+"text": "the",
+"start": 43.72,
+"end": 43.76
+},
+{
+"text": "bush?",
+"start": 43.84,
+"end": 44.36
+},
+{
+"text": "Peekaboo!",
+"start": 44.56,
+"end": 45.44
+},
+{
+"text": "Let's",
+"start": 45.68,
+"end": 45.92
+},
+{
+"text": "make",
+"start": 46.0,
+"end": 46.08
+},
+{
+"text": "a",
+"start": 46.16,
+"end": 46.24
+},
+{
+"text": "rainbow",
+"start": 46.32,
+"end": 46.72
+},
+{
+"text": "with",
+"start": 46.8,
+"end": 46.88
+},
+{
+"text": "the",
+"start": 46.92,
+"end": 46.96
+},
+{
+"text": "jellybeans!",
+"start": 47.04,
+"end": 47.92
+},
+{
+"text": "Red...",
+"start": 48.32,
+"end": 49.12
+},
+{
+"text": "orange...",
+"start": 49.4,
+"end": 50.08
+},
+{
+"text": "yellow...",
+"start": 50.32,
+"end": 50.96
+},
+{
+"text": "green...",
+"start": 51.2,
+"end": 51.84
+},
+{
+"text": "blue...",
+"start": 52.04,
+"end": 52.64
+},
+{
+"text": "purple!",
+"start": 52.88,
+"end": 53.2
+},
+{
+"text": "A",
+"start": 53.52,
+"end": 53.6
+},
+{
+"text": "jellybean",
+"start": 53.76,
+"end": 54.32
+},
+{
+"text": "rainbow!",
+"start": 54.4,
+"end": 55.12
+},
+{
+"text": "Jelly",
+"start": 55.52,
+"end": 55.92
+},
+{
+"text": "is",
+"start": 56.0,
+"end": 56.24
+},
+{
+"text": "happy!",
+"start": 56.32,
+"end": 56.8
+},
+{
+"text": "Can",
+"start": 57.12,
+"end": 57.28
+},
+{
+"text": "you",
+"start": 57.36,
+"end": 57.4
+},
+{
+"text": "make",
+"start": 57.44,
+"end": 57.6
+},
+{
+"text": "a",
+"start": 57.64,
+"end": 57.68
+},
+{
+"text": "happy",
+"start": 57.84,
+"end": 58.0
+},
+{
+"text": "face?",
+"start": 58.08,
+"end": 58.56
+},
+{
+"text": "Now",
+"start": 59.04,
+"end": 59.28
+},
+{
+"text": "Jelly",
+"start": 59.44,
+"end": 59.76
+},
+{
+"text": "is",
+"start": 59.84,
+"end": 60.08
+},
+{
+"text": "sleepy.",
+"start": 60.28,
+"end": 60.96
+},
+{
+"text": "[yawns]",
+"start": 61.04,
+"end": 62.08
+},
+{
+"text": "And",
+"start": 62.48,
+"end": 62.64
+},
+{
+"text": "now",
+"start": 62.72,
+"end": 62.96
+},
+{
+"text": "Jelly",
+"start": 63.04,
+"end": 63.36
+},
+{
+"text": "is",
+"start": 63.44,
+"end": 63.52
+},
+{
+"text": "surprised!",
+"start": 63.6,
+"end": 64.56
+},
+{
+"text": "Oh!",
+"start": 64.72,
+"end": 65.12
+},
+{
+"text": "Happy,",
+"start": 65.52,
+"end": 66.24
+},
+{
+"text": "sleepy,",
+"start": 66.4,
+"end": 67.12
+},
+{
+"text": "surprised!",
+"start": 67.2,
+"end": 68.16
+},
+{
+"text": "Can",
+"start": 68.32,
+"end": 68.48
+},
+{
+"text": "you",
+"start": 68.56,
+"end": 68.64
+},
+{
+"text": "jump",
+"start": 68.8,
+"end": 69.04
+},
+{
+"text": "like",
+"start": 69.12,
+"end": 69.2
+},
+{
+"text": "a",
+"start": 69.24,
+"end": 69.28
+},
+{
+"text": "jellybean?",
+"start": 69.36,
+"end": 70.08
+},
+{
+"text": "Jump",
+"start": 70.24,
+"end": 70.4
+},
+{
+"text": "with",
+"start": 70.48,
+"end": 70.64
+},
+{
+"text": "me!",
+"start": 70.72,
+"end": 70.96
+},
+{
+"text": "One!",
+"start": 71.36,
+"end": 71.88
+},
+{
+"text": "Two!",
+"start": 72.08,
+"end": 72.6
+},
+{
+"text": "Three!",
+"start": 72.8,
+"end": 73.2
+},
+{
+"text": "Four!",
+"start": 73.52,
+"end": 73.92
+},
+{
+"text": "Five!",
+"start": 74.24,
+"end": 74.88
+},
+{
+"text": "Phew!",
+"start": 75.04,
+"end": 75.6
+},
+{
+"text": "Great",
+"start": 75.84,
+"end": 76.16
+},
+{
+"text": "jumping!",
+"start": 76.32,
+"end": 76.88
+},
+{
+"text": "One",
+"start": 77.28,
+"end": 77.44
+},
+{
+"text": "of",
+"start": 77.48,
+"end": 77.52
+},
+{
+"text": "these",
+"start": 77.6,
+"end": 77.76
+},
+{
+"text": "jellybeans",
+"start": 77.84,
+"end": 78.4
+},
+{
+"text": "is",
+"start": 78.48,
+"end": 78.56
+},
+{
+"text": "different.",
+"start": 78.64,
+"end": 79.2
+},
+{
+"text": "Can",
+"start": 79.52,
+"end": 79.68
+},
+{
+"text": "you",
+"start": 79.72,
+"end": 79.76
+},
+{
+"text": "find",
+"start": 79.92,
+"end": 80.08
+},
+{
+"text": "it?",
+"start": 80.16,
+"end": 80.52
+},
+{
+"text": "It's",
+"start": 80.72,
+"end": 80.88
+},
+{
+"text": "the",
+"start": 80.96,
+"end": 81.04
+},
+{
+"text": "red",
+"start": 81.12,
+"end": 81.28
+},
+{
+"text": "one!",
+"start": 81.44,
+"end": 81.84
+},
+{
+"text": "All",
+"start": 82.0,
+"end": 82.16
+},
+{
+"text": "the",
+"start": 82.24,
+"end": 82.32
+},
+{
+"text": "others",
+"start": 82.4,
+"end": 82.72
+},
+{
+"text": "are",
+"start": 82.8,
+"end": 82.88
+},
+{
+"text": "green!",
+"start": 82.96,
+"end": 83.44
+},
+{
+"text": "It's",
+"start": 83.973,
+"end": 84.08
+},
+{
+"text": "getting",
+"start": 84.16,
+"end": 84.4
+},
+{
+"text": "dark",
+"start": 84.56,
+"end": 84.88
+},
+{
+"text": "at",
+"start": 84.96,
+"end": 85.04
+},
+{
+"text": "Jellybean",
+"start": 85.08,
+"end": 85.6
+},
+{
+"text": "Junction.",
+"start": 85.68,
+"end": 86.24
+},
+{
+"text": "Let's",
+"start": 86.64,
+"end": 86.88
+},
+{
+"text": "count",
+"start": 87.0,
+"end": 87.12
+},
+{
+"text": "the",
+"start": 87.16,
+"end": 87.2
+},
+{
+"text": "stars.",
+"start": 87.28,
+"end": 87.92
+},
+{
+"text": "One",
+"start": 88.4,
+"end": 88.64
+},
+{
+"text": "star...",
+"start": 88.72,
+"end": 89.6
+},
+{
+"text": "two",
+"start": 89.68,
+"end": 89.76
+},
+{
+"text": "stars...",
+"start": 89.92,
+"end": 90.88
+},
+{
+"text": "three",
+"start": 91.0,
+"end": 91.12
+},
+{
+"text": "stars!",
+"start": 91.28,
+"end": 91.84
+},
+{
+"text": "Goodnight,",
+"start": 92.24,
+"end": 92.64
+},
+{
+"text": "jellybeans.",
+"start": 92.72,
+"end": 93.52
+},
+{
+"text": "Sweet",
+"start": 93.84,
+"end": 94.08
+},
+{
+"text": "dreams!",
+"start": 94.16,
+"end": 94.88
+}
+]
+}
