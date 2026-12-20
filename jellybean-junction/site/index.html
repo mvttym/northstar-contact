@@ -76,10 +76,22 @@ footer{padding:28px 0 48px;color:var(--soft);font-size:15px}
   </div>
 </header>
 <nav><div class="wrap scroll">
-  <a href="#ep2">Episode 2</a><a href="#shorts">10 Shorts</a><a href="#short">Ep 1 Short</a><a href="#brand">Channel art</a><a href="#upload">Upload kit</a><a href="#season">Season 1</a><a href="#launch">First 30 days</a><a href="#risks">Risks</a><a href="#decide">Your decisions</a>
+  <a href="#audio">Audio fix</a><a href="#ep2">Episode 2</a><a href="#shorts">10 Shorts</a><a href="#short">Ep 1 Short</a><a href="#brand">Channel art</a><a href="#upload">Upload kit</a><a href="#season">Season 1</a><a href="#launch">First 30 days</a><a href="#risks">Risks</a><a href="#decide">Your decisions</a>
 </div></nav>
 
 <main>
+<section id="audio"><div class="wrap">
+  <h2>Audio fixed and checked three ways</h2>
+  <p>You heard problems in the audio, and you were right. All 13 videos were re-rendered with these fixes:</p>
+  <ul>
+    <li><strong>Clipped words.</strong> Several edits between narration takes landed inside words, because the voice's timestamps run 0.1 to 0.5 s off the real audio. Every edit now sits in a measured pause, with a short fade on each side.</li>
+    <li><strong>Music and effects too loud.</strong> The voice was only about 3.5 dB above the music; in “Goodnight, stars” it was below it, and chimes sat on top of counting words. The music now sits 15 dB under the voice and dips further while anyone speaks, and effects stay well clear of words. Every word is now at least 10 dB above the background; the one exception is the deliberately soft “sleepy” in “How does Jelly feel?” (+6.7 dB).</li>
+    <li><strong>Loudness and peaks.</strong> The earlier mastering fell short of its target and could push peaks to clipping. Now every file measures −15 LUFS, with peaks at or below −1.6 dBTP.</li>
+    <li><strong>Visuals on the beat.</strong> Pictures now react within about 0.15 s of the spoken word.</li>
+  </ul>
+  <p>The checks: (1) a measured check of every edit point before rendering; (2) on the finished files, checks that every word is present and in place, that the voice is clear of the music, and that the joins have no clicks; (3) an independent speech-to-text transcription of the final audio, which matched every script word for word.</p>
+</div></section>
+
 <section id="ep2"><div class="wrap hero">
   <video src="episode-02.mp4" poster="ep2-thumbnail.png" controls playsinline preload="metadata"></video>
   <div>
@@ -102,7 +114,7 @@ footer{padding:28px 0 48px;color:var(--soft);font-size:15px}
   <div>
     <h2>Episode 1, cut for Shorts</h2>
     <p>The episode is re-laid out for a vertical phone screen: the numeral sits on top, the beans on the meadow below, and four or five beans split into two rows so they stay big enough for small eyes.</p>
-    <p>Each number gets a chime in its own pitch, each bean lands with a boing, and the ukulele bed drops under the voice. The audio is mastered to YouTube's −14 LUFS.</p>
+    <p>Each number gets a chime in its own pitch, each bean lands with a boing, and the ukulele bed sits well under the voice and dips further while the narrator talks. The audio is mastered to −15 LUFS.</p>
     <figure style="max-width:220px"><img src="short-cover.png" alt="Vertical cover: 'Count to 5!' over five smiling jellybeans numbered 1 to 5"><figcaption>Short cover, 1080×1920</figcaption></figure>
   </div>
 </div></section>
@@ -156,7 +168,7 @@ Parents: pause after each number and ask "How many?". Kids love to answer!
     <li>Write about 150 words of script with pauses built in.</li>
     <li>Voice it in ElevenLabs with the same “Cozy Storyteller” voice and save the word timings.</li>
     <li>Edit the scenes in <code>tools/render_episode.py</code> and render the landscape and portrait versions.</li>
-    <li>Normalize audio to −14 LUFS and make the thumbnail with <code>tools/make_brand.py</code>.</li>
+    <li>Run the audio checks in <code>tools/qa/</code> (edit points, every word present and clear, loudness), then make the thumbnail with <code>tools/make_brand.py</code>.</li>
     <li>A person watches every episode before upload.</li>
   </ol>
 </div></section>

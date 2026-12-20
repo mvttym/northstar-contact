@@ -92,7 +92,7 @@ From episode 4 on, also make **compilations** (3 to 4 episodes joined, 10+ minut
 1. Write the script (about 150 words, with deliberate pauses). Template: Ep 1's script in `episode-01/timing.json`.
 2. Generate the narration with ElevenLabs: same voice, `eleven_v4`, 1 take (Ep 1 cost about 238 credits ≈ $0.04). Save the word timings it returns as `timing.json`.
 3. Edit `SEGS` and the scene functions in `render_episode.py` for the new concept. Run `python3 tools/render_episode.py . landscape` and then `portrait`.
-4. Normalize to −14 LUFS: `ffmpeg -i in.mp4 -c:v copy -af loudnorm=I=-14:TP=-1.5 out.mp4`.
+4. Audio is mixed and mastered by the renderer (`jj_engine.balance_mix` + `loudnorm_filter`: music 15 dB under the voice, −15 LUFS, peaks ≤ −1 dBTP). Before upload, run `python3 tools/qa/precheck.py`, `tools/qa/final_check.py` and `tools/qa/snr.py`; all must pass. Don't run a separate one-pass `loudnorm` afterwards: it silently switches to dynamic mode.
 5. Make the thumbnail with `make_brand.py`. Keep the pattern: big word, big numbers, characters with open mouths.
 6. **Have a person watch every episode before upload.** See the risks below.
 
