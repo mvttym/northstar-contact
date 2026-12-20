@@ -12,7 +12,10 @@ A gentle learning channel for ages 2 to 5. Bright jellybean characters teach cou
 | Short cover 1080×1920 | `episode-01/short-cover-1080x1920.png` |
 | Channel avatar 800×800 | `brand/avatar-800.png` |
 | Channel banner 2560×1440 (text inside the 1546×423 safe area) | `brand/banner-2560x1440.png` |
-| Renderer that makes the next episode from a new narration | `tools/render_episode.py`, `tools/jj_art.py`, `tools/make_brand.py` |
+| Episode 2, "Count to 10" (16:9, 1:09) + thumbnail | `episode-02/` |
+| 10 Shorts, each a different mini-lesson, with covers | `shorts/` |
+| Upload copy for Episode 2 and all Shorts | `UPLOAD_KIT.md` |
+| Renderers (shared engine + per-video scripts) | `tools/jj_engine.py`, `tools/render_ep02.py`, `tools/render_shorts.py`, `tools/render_episode.py` (Ep 1) |
 
 ---
 
@@ -64,7 +67,7 @@ Each episode reuses the same renderer. Only the narration and the scene choreogr
 | # | Episode | Teaches | Reuses |
 |---|---|---|---|
 | 1 | Count to 5 ✅ made | 1–5, five colors | — |
-| 2 | Count to 10 | 6–10 | number scenes |
+| 2 | Count to 10 ✅ made | 6–10, four new colors | number scenes |
 | 3 | Color Hide-and-Seek | colors (find the bean that's hiding) | beans + background |
 | 4 | Shape Parade | circle, square, triangle, star, heart | new shape sprites |
 | 5 | Big and Small | size words | bean scaling |

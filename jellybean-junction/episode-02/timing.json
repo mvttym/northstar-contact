@@ -1,0 +1,440 @@
+{
+"voice": "ElevenLabs 'Cozy Storyteller' (eleven_v4)",
+"words": [
+{
+"text": "Hi",
+"start": 0.08,
+"end": 0.24
+},
+{
+"text": "friends!",
+"start": 0.4,
+"end": 1.04
+},
+{
+"text": "Welcome",
+"start": 1.2,
+"end": 1.52
+},
+{
+"text": "back",
+"start": 1.6,
+"end": 1.76
+},
+{
+"text": "to",
+"start": 1.84,
+"end": 2.0
+},
+{
+"text": "Jellybean",
+"start": 2.08,
+"end": 2.64
+},
+{
+"text": "Junction!",
+"start": 2.72,
+"end": 3.52
+},
+{
+"text": "Last",
+"start": 3.76,
+"end": 4.08
+},
+{
+"text": "time,",
+"start": 4.16,
+"end": 4.56
+},
+{
+"text": "we",
+"start": 4.64,
+"end": 4.8
+},
+{
+"text": "counted",
+"start": 4.92,
+"end": 5.12
+},
+{
+"text": "to",
+"start": 5.24,
+"end": 5.36
+},
+{
+"text": "five.",
+"start": 5.6,
+"end": 6.24
+},
+{
+"text": "Today,",
+"start": 6.44,
+"end": 6.96
+},
+{
+"text": "let's",
+"start": 7.04,
+"end": 7.28
+},
+{
+"text": "count",
+"start": 7.44,
+"end": 7.6
+},
+{
+"text": "all",
+"start": 7.68,
+"end": 7.84
+},
+{
+"text": "the",
+"start": 7.92,
+"end": 7.96
+},
+{
+"text": "way",
+"start": 8.0,
+"end": 8.16
+},
+{
+"text": "to",
+"start": 8.24,
+"end": 8.4
+},
+{
+"text": "ten!",
+"start": 8.48,
+"end": 9.2
+},
+{
+"text": "First,",
+"start": 9.52,
+"end": 10.08
+},
+{
+"text": "let's",
+"start": 10.16,
+"end": 10.4
+},
+{
+"text": "warm",
+"start": 10.48,
+"end": 10.64
+},
+{
+"text": "up.",
+"start": 10.72,
+"end": 11.28
+},
+{
+"text": "One,",
+"start": 11.6,
+"end": 12.4
+},
+{
+"text": "two,",
+"start": 12.48,
+"end": 13.36
+},
+{
+"text": "three,",
+"start": 13.56,
+"end": 14.32
+},
+{
+"text": "four,",
+"start": 14.52,
+"end": 15.2
+},
+{
+"text": "five!",
+"start": 15.48,
+"end": 16.32
+},
+{
+"text": "Six!",
+"start": 16.6,
+"end": 17.28
+},
+{
+"text": "Six",
+"start": 17.36,
+"end": 17.6
+},
+{
+"text": "purple",
+"start": 17.76,
+"end": 18.08
+},
+{
+"text": "jellybeans.",
+"start": 18.24,
+"end": 19.28
+},
+{
+"text": "Purple!",
+"start": 19.52,
+"end": 20.4
+},
+{
+"text": "Seven!",
+"start": 20.64,
+"end": 21.36
+},
+{
+"text": "Seven",
+"start": 21.44,
+"end": 21.68
+},
+{
+"text": "pink",
+"start": 21.92,
+"end": 22.16
+},
+{
+"text": "jellybeans.",
+"start": 22.24,
+"end": 23.28
+},
+{
+"text": "Pink!",
+"start": 23.52,
+"end": 24.24
+},
+{
+"text": "Eight!",
+"start": 24.44,
+"end": 25.12
+},
+{
+"text": "Eight",
+"start": 25.2,
+"end": 25.36
+},
+{
+"text": "brown",
+"start": 25.6,
+"end": 25.92
+},
+{
+"text": "jellybeans.",
+"start": 26.0,
+"end": 27.04
+},
+{
+"text": "Brown!",
+"start": 27.32,
+"end": 28.0
+},
+{
+"text": "Nine!",
+"start": 28.08,
+"end": 28.96
+},
+{
+"text": "Nine",
+"start": 29.04,
+"end": 29.36
+},
+{
+"text": "gray",
+"start": 29.52,
+"end": 29.76
+},
+{
+"text": "jellybeans.",
+"start": 29.84,
+"end": 30.88
+},
+{
+"text": "Gray!",
+"start": 31.12,
+"end": 31.76
+},
+{
+"text": "Ten!",
+"start": 31.84,
+"end": 32.72
+},
+{
+"text": "Ten",
+"start": 32.8,
+"end": 33.12
+},
+{
+"text": "rainbow",
+"start": 33.36,
+"end": 33.76
+},
+{
+"text": "jellybeans.",
+"start": 33.92,
+"end": 34.96
+},
+{
+"text": "Wow!",
+"start": 35.2,
+"end": 35.92
+},
+{
+"text": "Now",
+"start": 36.0,
+"end": 36.16
+},
+{
+"text": "let's",
+"start": 36.24,
+"end": 36.4
+},
+{
+"text": "count",
+"start": 36.48,
+"end": 36.64
+},
+{
+"text": "to",
+"start": 36.72,
+"end": 36.8
+},
+{
+"text": "ten",
+"start": 36.88,
+"end": 37.04
+},
+{
+"text": "together!",
+"start": 37.12,
+"end": 38.24
+},
+{
+"text": "One...",
+"start": 38.32,
+"end": 39.2
+},
+{
+"text": "two...",
+"start": 39.4,
+"end": 40.16
+},
+{
+"text": "three...",
+"start": 40.36,
+"end": 41.2
+},
+{
+"text": "four...",
+"start": 41.36,
+"end": 42.08
+},
+{
+"text": "five...",
+"start": 42.32,
+"end": 43.12
+},
+{
+"text": "six...",
+"start": 43.32,
+"end": 44.0
+},
+{
+"text": "seven...",
+"start": 44.2,
+"end": 44.96
+},
+{
+"text": "eight...",
+"start": 45.12,
+"end": 45.84
+},
+{
+"text": "nine...",
+"start": 46.0,
+"end": 46.64
+},
+{
+"text": "ten!",
+"start": 46.84,
+"end": 47.44
+},
+{
+"text": "Hooray!",
+"start": 47.509,
+"end": 48.4
+},
+{
+"text": "You",
+"start": 48.48,
+"end": 48.56
+},
+{
+"text": "counted",
+"start": 48.64,
+"end": 49.12
+},
+{
+"text": "all",
+"start": 49.2,
+"end": 49.36
+},
+{
+"text": "the",
+"start": 49.4,
+"end": 49.44
+},
+{
+"text": "way",
+"start": 49.52,
+"end": 49.68
+},
+{
+"text": "to",
+"start": 49.76,
+"end": 49.92
+},
+{
+"text": "ten!",
+"start": 50.12,
+"end": 50.8
+},
+{
+"text": "See",
+"start": 50.88,
+"end": 50.96
+},
+{
+"text": "you",
+"start": 51.04,
+"end": 51.12
+},
+{
+"text": "next",
+"start": 51.24,
+"end": 51.36
+},
+{
+"text": "time",
+"start": 51.44,
+"end": 51.6
+},
+{
+"text": "at",
+"start": 51.68,
+"end": 51.84
+},
+{
+"text": "Jellybean",
+"start": 51.88,
+"end": 52.32
+},
+{
+"text": "Junction.",
+"start": 52.4,
+"end": 53.2
+},
+{
+"text": "Bye-bye!",
+"start": 53.24,
+"end": 54.08
+}
+]
+}

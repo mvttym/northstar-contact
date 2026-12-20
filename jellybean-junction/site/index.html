@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jellybean Junction: kids channel launch</title>
-<meta name="claude:search" content="Launch package for Jellybean Junction, a preschool YouTube channel. Watch the first episode, Count to 5, and its Short, and see the channel avatar, banner and thumbnail, a copy-ready upload kit, the season plan and the launch checklist. Sunny meadow look with glossy jellybean characters.">
+<meta name="claude:search" content="Launch package for Jellybean Junction, a preschool YouTube channel. Watch episodes Count to 5 and Count to 10 and eleven vertical Shorts, and see the channel avatar, banner and thumbnail, a copy-ready upload kit, the season plan and the launch checklist. Sunny meadow look with glossy jellybean characters.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -52,6 +52,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--orange);outline-off
 .steps{counter-reset:s;list-style:none;padding:0;display:grid;gap:10px}
 .steps li{counter-increment:s;padding-left:48px;position:relative}
 .steps li::before{content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;background:var(--orange);color:#fff;font-weight:800;display:grid;place-items:center}
+.reel{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,260px);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.reel figure{scroll-snap-align:start}.reel video{border-radius:16px;aspect-ratio:9/16}.reel figcaption b{display:block;color:var(--ink);font-size:16px}.pager{display:flex;gap:10px;margin:6px 0 10px}.note{color:var(--soft);font-size:15px}
 .risk{border-left:6px solid var(--pink)}
 .decide{background:var(--purple);color:#fff;border:0}
 .decide h2{color:#fff}
@@ -68,21 +69,38 @@ footer{padding:28px 0 48px;color:var(--soft);font-size:15px}
       <video src="episode-01.mp4" poster="thumbnail.png" controls playsinline preload="metadata"></video>
     </div>
     <div>
-      <h1>Jellybean Junction is ready to launch</h1>
-      <p class="lead">A calm learning channel for ages 2 to 5. Episode 1, “Count to 5”, is finished: voiced, scored and synced, with its Short, thumbnail, avatar and banner.</p>
-      <ul class="facts"><li>54-second episode</li><li>16:9 + 9:16 Short</li><li>Made for kids</li><li>Voice cost ≈ $0.04</li></ul>
+      <h1>Jellybean Junction: 2 episodes and 11 Shorts ready</h1>
+      <p class="lead">A calm learning channel for ages 2 to 5. Episodes 1 and 2 are finished, along with ten Shorts that each teach something different, plus thumbnails, covers, avatar and banner.</p>
+      <ul class="facts"><li>2 episodes</li><li>11 Shorts</li><li>Made for kids</li><li>Voice cost ≈ $0.20 total</li></ul>
     </div>
   </div>
 </header>
 <nav><div class="wrap scroll">
-  <a href="#short">The Short</a><a href="#brand">Channel art</a><a href="#upload">Upload kit</a><a href="#season">Season 1</a><a href="#launch">First 30 days</a><a href="#risks">Risks</a><a href="#decide">Your decisions</a>
+  <a href="#ep2">Episode 2</a><a href="#shorts">10 Shorts</a><a href="#short">Ep 1 Short</a><a href="#brand">Channel art</a><a href="#upload">Upload kit</a><a href="#season">Season 1</a><a href="#launch">First 30 days</a><a href="#risks">Risks</a><a href="#decide">Your decisions</a>
 </div></nav>
 
 <main>
+<section id="ep2"><div class="wrap hero">
+  <video src="episode-02.mp4" poster="ep2-thumbnail.png" controls playsinline preload="metadata"></video>
+  <div>
+    <h2>Episode 2: Count to 10</h2>
+    <p>A warm-up hop through 1 to 5, then four new colors: purple, pink, brown and gray. Ten comes as a whole rainbow of beans, and the episode ends with all ten counted together. Running time 1:09.</p>
+    <figure><img src="ep2-thumbnail.png" alt="Thumbnail: 'COUNT TO 10!' with ten colored jellybeans numbered 1 to 10"><figcaption>Episode 2 thumbnail</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="shorts"><div class="wrap">
+  <h2>Ten Shorts, ten different lessons</h2>
+  <p>Each Short teaches its own idea, so none is a re-cut of another, which keeps the channel clear of YouTube's mass-produced-content rule. Each one has its question on screen from the first frame and a pause for the child to answer.</p>
+  <div class="reel" id="reel" tabindex="0" aria-label="Shorts"></div>
+  <div class="pager"><button type="button" id="prev">Previous</button><button type="button" id="next">Next</button></div>
+  <p class="note">Titles, descriptions and tags for every Short are in <code>UPLOAD_KIT.md</code> in the repository.</p>
+</div></section>
+
 <section id="short"><div class="wrap short">
   <video src="short.mp4" poster="short-cover.png" controls playsinline preload="metadata"></video>
   <div>
-    <h2>Same episode, cut for Shorts</h2>
+    <h2>Episode 1, cut for Shorts</h2>
     <p>The episode is re-laid out for a vertical phone screen: the numeral sits on top, the beans on the meadow below, and four or five beans split into two rows so they stay big enough for small eyes.</p>
     <p>Each number gets a chime in its own pitch, each bean lands with a boing, and the ukulele bed drops under the voice. The audio is mastered to YouTube's −14 LUFS.</p>
     <figure style="max-width:220px"><img src="short-cover.png" alt="Vertical cover: 'Count to 5!' over five smiling jellybeans numbered 1 to 5"><figcaption>Short cover, 1080×1920</figcaption></figure>
@@ -158,8 +176,9 @@ Parents: pause after each number and ask "How many?". Kids love to answer!
   <ol>
     <li>Keep the name, or choose another after a trademark check?</li>
     <li>Keep this narrator voice, or audition others?</li>
-    <li>Which Google account owns the channel? Nothing has been created or uploaded yet.</li>
-    <li>Approve Episode 2 (“Count to 10”) so production continues.</li>
+    <li>Create the Google account yourself (Google requires the owner to sign up and verify by phone), then the YouTube channel from it.</li>
+    <li>Watch every video once with sound before uploading. Nothing has been posted.</li>
+    <li>Approve Episode 3 (“Color Hide-and-Seek”) so production continues.</li>
   </ol>
 </div></section>
 </main>
@@ -169,11 +188,16 @@ Parents: pause after each number and ask "How many?". Kids love to answer!
 {
   const C={red:'#ff3b4e',orange:'#ff8a00',yellow:'#e0a800',green:'#2ec35a',blue:'#2f8cff',purple:'#8a5cff'};
   const eps=[
-    ['Count to 5','1–5 and five colors','red',1],['Count to 10','6–10','orange'],['Color Hide-and-Seek','find the hiding color','yellow'],
+    ['Count to 5','1–5 and five colors','red',1],['Count to 10','6–10 and four new colors','orange',1],['Color Hide-and-Seek','find the hiding color','yellow'],
     ['Shape Parade','circle, square, triangle, star, heart','green'],['Big and Small','size words','blue'],['Up and Down, In and Out','position words','purple'],
     ['Jelly’s Feelings','happy, sad, sleepy, surprised','red'],['Five Little Jellybeans','counting down 5 to 0','orange'],['Rainbow Order','color sequence','yellow'],
     ['Opposites','fast/slow, loud/quiet','green'],['ABC with Jelly, part 1','letters A–F','blue'],['Goodnight Jellybeans','calm bedtime count','purple']];
+  const shorts=[['what-color','What color is it?','color names'],['how-many','How many jellybeans?','counting to 3'],['blast-off','5, 4, 3, 2, 1… Blast off!','counting down'],['big-and-small','Big or small?','size words'],['peekaboo','Where\u2019s Jelly? Peekaboo!','object permanence'],['jellybean-rainbow','Make a jellybean rainbow','color order'],['feelings','Happy, sleepy, surprised','feelings'],['jump-and-count','Jump and count to 5','counting + movement'],['odd-one-out','Which one is different?','odd one out'],['goodnight-stars','Count the stars, goodnight','bedtime counting']];
   const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  document.getElementById('reel').innerHTML=shorts.map(([f,t,d],i)=>{const n=String(i+1).padStart(2,'0');return `<figure><video src="short-${n}.mp4" poster="short-${n}.png" controls playsinline preload="none"></video><figcaption><b>${i+1}. ${esc(t)}</b>${esc(d)}</figcaption></figure>`}).join('');
+  const reel=document.getElementById('reel'),step=d=>reel.scrollBy({left:d*(reel.querySelector('figure').offsetWidth+18),behavior:'smooth'});
+  document.getElementById('prev').addEventListener('click',()=>step(-1));document.getElementById('next').addEventListener('click',()=>step(1));
+  reel.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
   document.getElementById('eps').innerHTML=eps.map(([t,d,c,done],i)=>`<li class="${done?'done':''}"><b style="background:${C[c]}">${i+1}</b><strong>${esc(t)}${done?' (made)':''}</strong><span>${esc(d)}</span></li>`).join('');
   document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
     try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copied';}
